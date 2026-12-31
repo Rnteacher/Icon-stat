@@ -1,6 +1,6 @@
 # Icon Stat
 
-Icon Stat is a Windows x64 Geode mod for Geometry Dash 2.2081 and Geode 5.10.1, plus a Cloudflare Worker/D1 backend. It publishes a verified player's exact unlocked icon IDs and adds a clickable total to profiles for other users of the mod.
+Icon Stat is a Windows x64 Geode mod for Geometry Dash 2.2091 and Geode 6.2.1, plus a Cloudflare Worker/D1 backend. It publishes a verified player's exact unlocked icon IDs and adds a clickable total to profiles for other users of the mod.
 
 The valid mod ID is `axolodlaat.icon-stat`: current Geode IDs allow lowercase ASCII letters, periods, underscores, and hyphens.
 
