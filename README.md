@@ -7,7 +7,7 @@ The valid mod ID is `axolodlaat.icon-stat`: current Geode IDs allow lowercase AS
 ## Architecture
 
 ```text
-GD 2.2081 + Geode mod
+GD 2.2091 + Geode mod
   ├─ GameManager::countForType + isIconUnlocked  ──> exact local collection
   ├─ Argon challenge ──> account-scoped token
   └─ async Geode WebRequest over HTTPS
